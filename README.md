@@ -1,0 +1,2 @@
+# Field-Validator
+This project is a console-based Java application that manages personal information for students, instructors, and general individuals. It collects and validates data such as names, emails, social security numbers, and ages, stores all entries in a central collection, and can identify the oldest or youngest person dynamically. A utility class is included to handle validation and ensure data accuracy throughout the program.
